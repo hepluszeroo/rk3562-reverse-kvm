@@ -1,0 +1,7 @@
+# Server requirements (RK3562)
+# Install with: apt-get install python3-evdev
+# Or: pip3 install evdev
+
+# Client requirements (Mac/PC)
+pyobjc-framework-Quartz>=9.0  # macOS only
+pyautogui>=0.9.53  # Fallback for non-macOS or when Quartz unavailable
